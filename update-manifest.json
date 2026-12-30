@@ -72,6 +72,13 @@
     }
   },
   "changelog": {
+    "2.0.7": {
+      "date": "2026-12-30",
+      "highlights": [
+        "When you sign in on a new computer, the computer you already use asks before it shares your matters. Type the number you see on the new one to let it in.",
+        "CustodyComms now reads printed TalkingParents conversations and calls and voicemails from Google Voice."
+      ]
+    },
     "2.0.6": {
       "date": "2026-12-23",
       "highlights": [

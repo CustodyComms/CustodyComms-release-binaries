@@ -75,8 +75,8 @@
     "2.0.7": {
       "date": "2026-12-30",
       "highlights": [
-        "When you sign in on a new computer, the computer you already use asks before it shares your matters. Type the number you see on the new one to let it in.",
-        "CustodyComms now reads calls and voicemails from Google Voice."
+        "Google Voice calls and voicemails now come in. See who viewed a message, when a TalkingParents or AppClose record says so.",
+        "A new computer has to ask first. It shows a number. Type it on a device you already use."
       ]
     },
     "2.0.6": {
